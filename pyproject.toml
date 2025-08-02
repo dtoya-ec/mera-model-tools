@@ -1,0 +1,18 @@
+[project]
+name = "mera-model-tools"
+version = "1.0"
+description = "Command line tools for MERA"
+requires-python = ">=3.8"
+dependencies = [
+    "mera>=2.3.0",
+    "mera_models>=2.3.0",   
+]
+
+[project.scripts]
+mera-deploy = "commands.deploy:main"
+mera-quantize = "commands.quantize:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
